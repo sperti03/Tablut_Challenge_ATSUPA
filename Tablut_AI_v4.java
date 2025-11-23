@@ -62,7 +62,7 @@ public class Tablut_AI_v4 extends TablutClient {
         int timeout = 60;
         String ipAddress = "localhost";
         String datasetDir = null;
-        String modelPath = "models/v2/model_v2.onnx";
+        String modelPath = "model/model.onnx";
         
         if (args.length < 3) {
             System.out.println("You must specify which player you are (WHITE or BLACK), the timeout in seconds and the IP address of the server");
